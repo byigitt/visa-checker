@@ -1,12 +1,5 @@
-# ÖNEMLİ BİLGİLENDİRME
-```
-merhabalar,
-
-anlık olarak kod VFS güncellemelerinden dolayı işe yaramıyor,
-github üzerinden daha güncellenmiş versiyonlara araştırarak erişebilirsiniz.
-
-teşekkürler!
-```
+> [!NOTE]
+> **Bu projenin bakımı devam ediyor.** Botun kullandığı randevu API'si VFS Global güncellemelerinden sonra yanıt vermediği için randevu kontrolü geçici olarak devre dışı. Yeni bir veri kaynağına geçiş üzerinde çalışılacak; gelişmeleri [#18](https://github.com/byigitt/visa-checker/issues/18) üzerinden takip edebilirsiniz. Katkılara ve veri kaynağı önerilerine açığız.
 
 # 🔍 Schengen Vize Randevu Takip Botu
 
