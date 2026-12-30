@@ -1,6 +1,3 @@
-> [!NOTE]
-> **Bu projenin bakımı devam ediyor.** Botun kullandığı randevu API'si VFS Global güncellemelerinden sonra yanıt vermediği için randevu kontrolü geçici olarak devre dışı. Yeni bir veri kaynağına geçiş üzerinde çalışılacak. Katkılara ve veri kaynağı önerilerine açığız.
-
 # 🔍 Schengen Vize Randevu Takip Botu
 
 Bu bot, Schengen vizesi için randevu durumlarını otomatik olarak takip eder ve uygun randevular bulunduğunda Telegram üzerinden bildirim gönderir.
